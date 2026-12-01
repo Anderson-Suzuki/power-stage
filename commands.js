@@ -55,13 +55,17 @@
     PS.COLORS.forEach((c, i) => { MAP["color_" + target + "_" + i] = () => PS.applyColor(target, c[1]); });
   });
 
-  Office.onReady(() => {
-    Object.keys(MAP).forEach((name) => {
-      Office.actions.associate(name, async (event) => {
-        try { await MAP[name](); } finally { event.completed(); }
-      });
+  // Registra as funções JÁ, no carregamento do arquivo (não dentro do onReady):
+  // no 1º clique o PowerPoint chama a função assim que a página abre; se o registro
+  // esperar o onReady, aparece "não foi possível encontrar a função" e só o 2º clique funciona.
+  Object.keys(MAP).forEach((name) => {
+    Office.actions.associate(name, async (event) => {
+      try { await Office.onReady(); await MAP[name](); }
+      catch (e) { try { PS.notify("Erro: " + (e && e.message ? e.message : e)); } catch (x) { /* ok */ } }
+      finally { event.completed(); }
     });
   });
+  Office.onReady(() => {});
 
   window.PS_COMMANDS = Object.keys(MAP); // usado pelo build para conferir o manifesto
 })();

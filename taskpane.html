@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="taskpane.css">
   <script src="core.js"></script>
   <script src="taskpane.js" defer></script>
+  <script src="selftest.js" defer></script>
 </head>
 <body>
   <header class="top">
@@ -29,6 +30,7 @@
       <option value="template">Template Stage</option>
       <option value="atalhos">Atalhos do Mac</option>
       <option value="sobre">Sobre</option>
+      <option value="autoteste">Autoteste</option>
     </select>
   </header>
 
@@ -177,6 +179,15 @@
     <p class="muted small" id="aboutVer"></p>
   </section>
 
-  <script>window.PS_VERSION = "1.0.0.1";</script>
+  <!-- AUTOTESTE -->
+  <section data-page="autoteste">
+    <h1>Autoteste</h1>
+    <p class="muted">Cria um slide de teste no fim da apresentação, roda as funções e apaga o slide. Use numa apresentação nova.</p>
+    <button id="stRun" class="primary">Rodar autoteste</button>
+    <button id="stCopy">Copiar resultado</button>
+    <pre id="stOut" class="small"></pre>
+  </section>
+
+  <script>window.PS_VERSION = "1.0.0.2";</script>
 </body>
 </html>

@@ -47,6 +47,7 @@
     try {
       return await PowerPoint.run(fn);
     } catch (e) {
+      if (PS.strict) throw e; // autoteste: deixa o erro subir
       const msg = e instanceof PsError ? e.message : "Não foi possível concluir: " + (e && e.message ? e.message : e);
       PS.notify(msg);
       return undefined;

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Power Stage</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <style>
+    body { font: 14px/1.45 -apple-system, "Segoe UI", "Open Sans", sans-serif; margin: 0; padding: 20px; color: #1c1b1f; background: #fff; }
+    h1 { font-size: 13px; color: #6D23F8; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 10px; }
+    p { margin: 0 0 18px; white-space: pre-wrap; }
+    button { background: #6D23F8; color: #fff; border: 0; border-radius: 6px; padding: 8px 18px; font: inherit; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Power Stage</h1>
+  <p id="m"></p>
+  <button id="ok">OK</button>
+  <script>
+    document.getElementById("m").textContent = decodeURIComponent(location.hash.slice(1));
+    Office.onReady(() => {
+      document.getElementById("ok").onclick = () => Office.context.ui.messageParent("ok");
+    });
+  </script>
+</body>
+</html>

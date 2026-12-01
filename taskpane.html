@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power Stage</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <link rel="stylesheet" href="taskpane.css">
+  <script src="core.js"></script>
+  <script src="taskpane.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <img src="assets/icons/stage-logo-32.png" alt="" width="20" height="20">
+    <span class="brand">Power Stage</span>
+    <select id="nav" aria-label="Ir para">
+      <option value="painel">Início</option>
+      <option value="visuals-all">All Visuals</option>
+      <option value="visuals-my">My Visuals</option>
+      <option value="visuals-models">Modelos de referência</option>
+      <option value="check">Check</option>
+      <option value="tamanho">Tamanho exato</option>
+      <option value="replace">Replace Color</option>
+      <option value="custom-round">Cantos personalizados</option>
+      <option value="custom-angle">Ângulo personalizado</option>
+      <option value="custom-harvey">Harvey ball personalizada</option>
+      <option value="mini">Mini Slide</option>
+      <option value="salvar-slides">Salvar slides</option>
+      <option value="template">Template Stage</option>
+      <option value="atalhos">Atalhos do Mac</option>
+      <option value="sobre">Sobre</option>
+    </select>
+  </header>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- INÍCIO -->
+  <section data-page="painel">
+    <h1>Power Stage</h1>
+    <p class="muted">As funções ficam na aba <b>Power Stage</b> do ribbon. Aqui ficam as que pedem um valor ou uma lista.</p>
+    <div class="grid">
+      <button class="tile" data-go="visuals-all">All Visuals</button>
+      <button class="tile" data-go="visuals-my">My Visuals</button>
+      <button class="tile" data-go="check">Check</button>
+      <button class="tile" data-go="tamanho">Tamanho exato</button>
+      <button class="tile" data-go="replace">Replace Color</button>
+      <button class="tile" data-go="custom-round">Cantos</button>
+    </div>
+    <h2>Paleta Stage</h2>
+    <p class="muted">Clique numa cor e escolha onde aplicar.</p>
+    <div class="seg" id="colorTarget">
+      <button data-t="fill" class="on">Preenchimento</button><button data-t="line">Contorno</button><button data-t="font">Fonte</button>
+    </div>
+    <div id="palette" class="palette"></div>
+    <p class="muted small" id="apiInfo"></p>
+  </section>
+
+  <!-- VISUALS -->
+  <section data-page="visuals-all" data-lib="visuais">
+    <h1>All Visuals</h1>
+    <input type="search" class="lib-search" placeholder="Buscar (ex.: barras, ciclo, matriz)">
+    <div class="chips lib-cats"></div>
+    <div class="lib-grid"></div>
+  </section>
+  <section data-page="visuals-models" data-lib="modelos">
+    <h1>Modelos de referência</h1>
+    <input type="search" class="lib-search" placeholder="Buscar">
+    <div class="chips lib-cats"></div>
+    <div class="lib-grid"></div>
+  </section>
+  <section data-page="visuals-my">
+    <h1>My Visuals</h1>
+    <p class="muted">Ficam guardados só neste computador.</p>
+    <div class="row"><input id="myName" placeholder="Nome do visual"><button id="mySave" class="primary">Salvar slide atual</button></div>
+    <div id="myGrid" class="lib-grid"></div>
+  </section>
+
+  <!-- CHECK -->
+  <section data-page="check">
+    <h1>Check</h1>
+    <p class="muted">Lista o que precisa de atenção. Clique num item para ir até ele.</p>
+    <button id="checkRun" class="primary">Verificar apresentação</button>
+    <div id="checkOut"></div>
+  </section>
+
+  <!-- TAMANHO -->
+  <section data-page="tamanho">
+    <h1>Tamanho exato</h1>
+    <div class="row"><button id="sizeRead">Ler da seleção</button><span class="muted small" id="sizeInfo"></span></div>
+    <label>Largura (cm)<input id="sizeW" type="number" step="0.01" min="0"></label>
+    <label>Altura (cm)<input id="sizeH" type="number" step="0.01" min="0"></label>
+    <label class="check"><input id="sizeRatio" type="checkbox"> Manter proporção (preencha só um dos campos)</label>
+    <button id="sizeApply" class="primary">Aplicar</button>
+  </section>
+
+  <!-- REPLACE COLOR -->
+  <section data-page="replace">
+    <h1>Replace Color</h1>
+    <label>Cor atual<input id="rcFrom" type="text" placeholder="#6D23F8"></label>
+    <label>Nova cor<input id="rcTo" type="text" placeholder="#6200EE"></label>
+    <div class="palette mini" id="rcPalette"></div>
+    <label>Onde
+      <select id="rcScope"><option value="all">Apresentação inteira</option><option value="selected">Slides selecionados</option></select>
+    </label>
+    <button id="rcRun" class="primary">Trocar</button>
+  </section>
+
+  <!-- CUSTOM -->
+  <section data-page="custom-round">
+    <h1>Cantos arredondados</h1>
+    <p class="muted">Vale para qualquer retângulo, caixa de texto ou retângulo arredondado. 0 = reto, 100 = máximo.</p>
+    <label>Arredondamento (0–100)<input id="crVal" type="number" min="0" max="100" value="15"></label>
+    <button id="crRun" class="primary">Aplicar</button>
+  </section>
+  <section data-page="custom-angle">
+    <h1>Ângulo de chevron</h1>
+    <label>Ponta (0–100)<input id="caVal" type="number" min="0" max="100" value="30"></label>
+    <button id="caRun" class="primary">Aplicar</button>
+  </section>
+  <section data-page="custom-harvey">
+    <h1>Harvey ball</h1>
+    <label>Percentual (0–100)<input id="hbVal" type="number" min="0" max="100" value="60"></label>
+    <button id="hbRun" class="primary">Inserir</button>
+  </section>
+
+  <!-- MINI SLIDE -->
+  <section data-page="mini">
+    <h1>Mini Slide</h1>
+    <label>Número do slide<input id="msVal" type="number" min="1" value="1"></label>
+    <button id="msRun" class="primary">Inserir miniatura</button>
+    <p class="muted small">A miniatura é uma imagem do slide (não se atualiza sozinha).</p>
+  </section>
+
+  <!-- SALVAR SLIDES -->
+  <section data-page="salvar-slides">
+    <h1>Salvar slides selecionados</h1>
+    <p class="muted">Gera um .pptx só com os slides selecionados (mantém master e tema).</p>
+    <label>Nome do arquivo<input id="ssName" value="Slides selecionados"></label>
+    <button id="ssRun" class="primary">Gerar arquivo</button>
+    <p id="ssOut" class="small"></p>
+  </section>
+
+  <!-- TEMPLATE -->
+  <section data-page="template">
+    <h1>Template Stage</h1>
+    <p>No Mac, o add-in não consegue trocar o master de uma apresentação aberta. Para usar o template oficial:</p>
+    <ol>
+      <li>Abra o arquivo <b>Template Stage.potx</b> que veio no instalador (ele cria uma apresentação nova já no padrão).</li>
+      <li>Para levar slides antigos: no PowerPoint, <b>Página Inicial &gt; Novo Slide &gt; Reutilizar Slides</b> e desmarque “Manter formatação original”.</li>
+      <li>Depois use <b>Reapply Titles</b> e <b>Unify Fonts</b> para padronizar.</li>
+    </ol>
+  </section>
+
+  <!-- ATALHOS -->
+  <section data-page="atalhos">
+    <h1>Atalhos do PowerPoint no Mac</h1>
+    <table class="keys">
+      <tr><td>Agrupar / desagrupar</td><td>⌘ ⌥ G / ⌘ ⌥ ⇧ G</td></tr>
+      <tr><td>Duplicar</td><td>⌘ D</td></tr>
+      <tr><td>Copiar / colar formatação</td><td>⌘ ⇧ C / ⌘ ⇧ V</td></tr>
+      <tr><td>Colar especial</td><td>⌘ ⌃ V</td></tr>
+      <tr><td>Novo slide</td><td>⌘ ⇧ N</td></tr>
+      <tr><td>Aumentar / diminuir fonte</td><td>⌘ ⇧ &gt; / ⌘ ⇧ &lt;</td></tr>
+      <tr><td>Alinhar texto esq. / centro / dir.</td><td>⌘ L / ⌘ E / ⌘ R</td></tr>
+      <tr><td>Trazer para frente / enviar para trás</td><td>⌘ ⇧ F / ⌘ ⇧ B</td></tr>
+      <tr><td>Mover com precisão</td><td>⌥ + setas</td></tr>
+      <tr><td>Selecionar tudo</td><td>⌘ A</td></tr>
+      <tr><td>Apresentar do início / do atual</td><td>⌘ ⇧ ↩ / ⌘ ↩</td></tr>
+      <tr><td>Ocultar a faixa de opções</td><td>⌘ ⌥ R</td></tr>
+    </table>
+  </section>
+
+  <!-- SOBRE -->
+  <section data-page="sobre">
+    <h1>Sobre</h1>
+    <p>Power Stage para Mac, Windows e PowerPoint na web. Desenvolvido pela Stage Consulting.</p>
+    <p class="muted small" id="aboutVer"></p>
+  </section>
+
+  <script>window.PS_VERSION = "1.0.0.1";</script>
+</body>
+</html>

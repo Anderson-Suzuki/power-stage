@@ -1,0 +1,233 @@
+[
+ {
+  "id": "M001",
+  "cat": "Cases",
+  "name": "Centro de Serviços Compartilhado",
+  "title": "Centro de Serviços Compartilhado",
+  "tags": "One-pagers",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2147483632,
+  "miniatura": "Miniaturas/M001.jpg"
+ },
+ {
+  "id": "M002",
+  "cat": "Cases",
+  "name": "Jornada CRM",
+  "title": "Jornada CRM",
+  "tags": "One-pagers",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2147483638,
+  "miniatura": "Miniaturas/M002.jpg"
+ },
+ {
+  "id": "M003",
+  "cat": "Comercial",
+  "name": "Estrutura do Projeto",
+  "title": "Estrutura do Projeto",
+  "tags": "Produtização",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2147475375,
+  "miniatura": "Miniaturas/M003.jpg"
+ },
+ {
+  "id": "M004",
+  "cat": "Comercial",
+  "name": "Profissionais Stage",
+  "title": "Profissionais Stage",
+  "tags": "Produtização",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2147475365,
+  "miniatura": "Miniaturas/M004.jpg"
+ },
+ {
+  "id": "M005",
+  "cat": "Comercial",
+  "name": "Gestão da Equipe – Alterações na composição do time",
+  "title": "Gestão da Equipe – Alterações na composição do time",
+  "tags": "Produtização",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2147475360,
+  "miniatura": "Miniaturas/M005.jpg"
+ },
+ {
+  "id": "M006",
+  "cat": "Comercial",
+  "name": "Aceleradores & Assets Stage",
+  "title": "Aceleradores & Assets Stage",
+  "tags": "Produtização",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2147475300,
+  "miniatura": "Miniaturas/M006.jpg"
+ },
+ {
+  "id": "M007",
+  "cat": "Comercial",
+  "name": "Estratégia Stage\u000bEstratégia de Pessoas",
+  "title": "Estratégia Stage\u000bEstratégia de Pessoas",
+  "tags": "Produtização",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2147475379,
+  "miniatura": "Miniaturas/M007.jpg"
+ },
+ {
+  "id": "M008",
+  "cat": "Metodologia · Essenciais",
+  "name": "Visão geral do projeto\u000bBig Numbers",
+  "title": "Visão geral do projeto\u000bBig Numbers",
+  "tags": "Big Numbers & Visão Geral",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2147483334,
+  "miniatura": "Miniaturas/M008.jpg"
+ },
+ {
+  "id": "M009",
+  "cat": "Metodologia · Essenciais",
+  "name": "Entrevistas internas\u000bSerão realizadas entrevistas internas com as áreas da Pearson para in",
+  "title": "Entrevistas internas\u000bSerão realizadas entrevistas internas com as áreas da Pearson para in",
+  "tags": "Entrevistas",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2134961539,
+  "miniatura": "Miniaturas/M009.jpg"
+ },
+ {
+  "id": "M010",
+  "cat": "Metodologia · Essenciais",
+  "name": "Volume de entrevistas",
+  "title": "Volume de entrevistas",
+  "tags": "Entrevistas",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2147483583,
+  "miniatura": "Miniaturas/M010.jpg"
+ },
+ {
+  "id": "M011",
+  "cat": "Metodologia · Essenciais",
+  "name": "Metodologia de entrevista",
+  "title": "Metodologia de entrevista",
+  "tags": "Entrevistas",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 357,
+  "miniatura": "Miniaturas/M011.jpg"
+ },
+ {
+  "id": "M012",
+  "cat": "Metodologia · Essenciais",
+  "name": "Entrevistas com franqueados\u000bContexto do projeto CRM",
+  "title": "Entrevistas com franqueados\u000bContexto do projeto CRM",
+  "tags": "Entrevistas",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 353,
+  "miniatura": "Miniaturas/M012.jpg"
+ },
+ {
+  "id": "M013",
+  "cat": "Metodologia",
+  "name": "Arquitetura AS IS",
+  "title": "Arquitetura AS IS",
+  "tags": "Arquitetura Técnica",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 438,
+  "miniatura": "Miniaturas/M013.jpg"
+ },
+ {
+  "id": "M014",
+  "cat": "Metodologia",
+  "name": "Estrutura de acessos Franqueadora à Usuário - Grupo de Franquias",
+  "title": "Estrutura de acessos Franqueadora à Usuário - Grupo de Franquias",
+  "tags": "Arquitetura Técnica",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 345,
+  "miniatura": "Miniaturas/M014.jpg"
+ },
+ {
+  "id": "M015",
+  "cat": "Metodologia",
+  "name": "Blueprint Funcional - Sumário Executivo",
+  "title": "Blueprint Funcional - Sumário Executivo",
+  "tags": "Blueprint Funcional",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 403,
+  "miniatura": "Miniaturas/M015.jpg"
+ },
+ {
+  "id": "M016",
+  "cat": "Metodologia",
+  "name": "CRM – Macro Arquitetura",
+  "title": "CRM – Macro Arquitetura",
+  "tags": "Blueprint Funcional",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 366,
+  "miniatura": "Miniaturas/M016.jpg"
+ },
+ {
+  "id": "M017",
+  "cat": "Metodologia",
+  "name": "Blueprint Funcional – N1",
+  "title": "Blueprint Funcional – N1",
+  "tags": "Blueprint Funcional",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 339,
+  "miniatura": "Miniaturas/M017.jpg"
+ },
+ {
+  "id": "M018",
+  "cat": "Metodologia",
+  "name": "Heurísticas de UX",
+  "title": "Heurísticas de UX",
+  "tags": "Levantamento de Dores",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 2147473997,
+  "miniatura": "Miniaturas/M018.jpg"
+ },
+ {
+  "id": "M019",
+  "cat": "Metodologia",
+  "name": "Funcionalidades – Pacote Básico",
+  "title": "Funcionalidades – Pacote Básico",
+  "tags": "Modelo Comercial",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 479,
+  "miniatura": "Miniaturas/M019.jpg"
+ },
+ {
+  "id": "M020",
+  "cat": "Metodologia",
+  "name": "RFI – Metodologia e Resumo",
+  "title": "RFI – Metodologia e Resumo",
+  "tags": "RFI",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 415,
+  "miniatura": "Miniaturas/M020.jpg"
+ },
+ {
+  "id": "M021",
+  "cat": "Metodologia",
+  "name": "RFI – Critérios de Avaliação por Categoria",
+  "title": "RFI – Critérios de Avaliação por Categoria",
+  "tags": "RFI",
+  "hint": "",
+  "arquivo": "STG_Modelos_Referencia_v1.pptx",
+  "sldId": 410,
+  "miniatura": "Miniaturas/M021.jpg"
+ }
+]

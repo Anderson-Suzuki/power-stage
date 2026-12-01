@@ -1,0 +1,55 @@
+:root {
+  --brand: #6D23F8; --brand-2: #6200EE; --brand-ink: #19003C; --tint: #F6EEFF; --tint-2: #EADDFF;
+  --ink: #1c1b1f; --muted: #605d66; --line: #e6e1e5; --bg: #ffffff; --card: #ffffff; --danger: #BA1B1B;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e6e1e5; --muted: #b0abb6; --line: #3a3740; --bg: #1c1b1f; --card: #26242b; --tint: #2b2140; --tint-2: #3a2a5c; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 13px/1.45 -apple-system, "Segoe UI", "Open Sans", sans-serif; color: var(--ink); background: var(--bg); }
+.top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 10px 12px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.brand { font-weight: 700; color: var(--brand); flex: 1; }
+#nav { max-width: 55%; }
+section { display: none; padding: 12px; }
+section.on { display: block; }
+h1 { font-size: 16px; margin: 4px 0 8px; }
+h2 { font-size: 13px; margin: 18px 0 6px; text-transform: uppercase; letter-spacing: .06em; color: var(--brand); }
+.muted { color: var(--muted); }
+.small { font-size: 11px; }
+label { display: block; margin: 10px 0; font-weight: 600; }
+label input, label select { display: block; width: 100%; margin-top: 4px; }
+label.check { font-weight: 400; display: flex; gap: 6px; align-items: center; }
+label.check input { width: auto; margin: 0; }
+input, select { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); }
+button { font: inherit; padding: 7px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); cursor: pointer; }
+button:hover { border-color: var(--brand); }
+button.primary { background: var(--brand); border-color: var(--brand); color: #fff; }
+button.primary:hover { background: var(--brand-2); }
+.row { display: flex; gap: 8px; align-items: center; margin: 8px 0; }
+.row input { flex: 1; min-width: 0; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0; }
+.tile { text-align: left; padding: 12px; background: var(--tint); border-color: transparent; font-weight: 600; }
+.seg { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; margin-bottom: 8px; }
+.seg button { flex: 1; border: 0; border-radius: 0; }
+.seg button.on { background: var(--brand); color: #fff; }
+.palette { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.palette.mini { grid-template-columns: repeat(9, 1fr); gap: 4px; }
+.swatch { aspect-ratio: 1; border-radius: 6px; border: 1px solid var(--line); padding: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0; }
+.chip { padding: 3px 9px; border-radius: 99px; font-size: 11px; }
+.chip.on { background: var(--brand); color: #fff; border-color: var(--brand); }
+.lib-search { width: 100%; }
+.lib-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.card { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--card); cursor: pointer; text-align: left; padding: 0; display: flex; flex-direction: column; }
+.card:hover { border-color: var(--brand); }
+.card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: var(--tint); }
+.card span { padding: 6px 8px; font-size: 11px; font-weight: 600; }
+.card .del { align-self: flex-end; margin: 0 6px 6px; padding: 2px 8px; font-size: 11px; }
+#toast { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 5; display: none; padding: 10px 12px; border-radius: 8px; background: var(--brand-ink); color: #fff; box-shadow: 0 4px 16px rgba(0,0,0,.2); }
+#toast.on { display: block; }
+.issue { display: block; width: 100%; text-align: left; margin: 4px 0; padding: 8px 10px; }
+.issue b { color: var(--brand); }
+.keys { width: 100%; border-collapse: collapse; }
+.keys td { padding: 6px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.keys td:last-child { white-space: nowrap; text-align: right; font-weight: 600; }
+ol { padding-left: 18px; }
